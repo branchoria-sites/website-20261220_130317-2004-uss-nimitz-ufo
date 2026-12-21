@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "page_count": 4,
+  "total_page_seconds": 61.9629,
+  "average_page_seconds": 15.4907,
+  "phase_totals_seconds": {
+    "media_svg": 54.458,
+    "monetization": 4.8565,
+    "content_assembly": 1.1406,
+    "quality_write": 0.9574,
+    "internal_links": 0.2686,
+    "content_cleanup_final": 0.264,
+    "youtube": 0.0137,
+    "content_cleanup_initial": 0.0035,
+    "preparation": 0.0005
+  },
+  "slowest_pages": [
+    {
+      "base_name": "The_2004_USS_Nimitz_UFO_encounters_bf3960",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 16.9664,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0014,
+        "internal_links": 0.0814,
+        "content_cleanup_final": 0.0851,
+        "media_svg": 13.5313,
+        "youtube": 0.0044,
+        "content_assembly": 0.362,
+        "monetization": 2.6348,
+        "quality_write": 0.2659
+      }
+    },
+    {
+      "base_name": "The_2004_USS_Nimitz_UFO_encounters_bf3960_nimitz_intercept_accounts_e8bf89",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 15.4116,
+      "phases": {
+        "preparation": 0.0002,
+        "content_cleanup_initial": 0.001,
+        "internal_links": 0.0771,
+        "content_cleanup_final": 0.057,
+        "media_svg": 13.6859,
+        "youtube": 0.0034,
+        "content_assembly": 0.3257,
+        "monetization": 1.0077,
+        "quality_write": 0.2537
+      }
+    },
+    {
+      "base_name": "The_2004_USS_Nimitz_UFO_encounters_bf3960_flir1_video_evidence_03f5a6",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 15.3934,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.0887,
+        "content_cleanup_final": 0.056,
+        "media_svg": 13.6881,
+        "youtube": 0.0032,
+        "content_assembly": 0.2131,
+        "monetization": 1.1147,
+        "quality_write": 0.2285
+      }
+    },
+    {
+      "base_name": "The_2004_USS_Nimitz_UFO_encounters_bf3960_official_confirmation_governance_61d54d",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 14.1915,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0214,
+        "content_cleanup_final": 0.0659,
+        "media_svg": 13.5527,
+        "youtube": 0.0027,
+        "content_assembly": 0.2398,
+        "monetization": 0.0993,
+        "quality_write": 0.2093
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "The_2004_USS_Nimitz_UFO_encounters_bf3960",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 16.9664,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0014,
+        "internal_links": 0.0814,
+        "content_cleanup_final": 0.0851,
+        "media_svg": 13.5313,
+        "youtube": 0.0044,
+        "content_assembly": 0.362,
+        "monetization": 2.6348,
+        "quality_write": 0.2659
+      }
+    },
+    {
+      "base_name": "The_2004_USS_Nimitz_UFO_encounters_bf3960_flir1_video_evidence_03f5a6",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 15.3934,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.0887,
+        "content_cleanup_final": 0.056,
+        "media_svg": 13.6881,
+        "youtube": 0.0032,
+        "content_assembly": 0.2131,
+        "monetization": 1.1147,
+        "quality_write": 0.2285
+      }
+    },
+    {
+      "base_name": "The_2004_USS_Nimitz_UFO_encounters_bf3960_nimitz_intercept_accounts_e8bf89",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 15.4116,
+      "phases": {
+        "preparation": 0.0002,
+        "content_cleanup_initial": 0.001,
+        "internal_links": 0.0771,
+        "content_cleanup_final": 0.057,
+        "media_svg": 13.6859,
+        "youtube": 0.0034,
+        "content_assembly": 0.3257,
+        "monetization": 1.0077,
+        "quality_write": 0.2537
+      }
+    },
+    {
+      "base_name": "The_2004_USS_Nimitz_UFO_encounters_bf3960_official_confirmation_governance_61d54d",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 14.1915,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0214,
+        "content_cleanup_final": 0.0659,
+        "media_svg": 13.5527,
+        "youtube": 0.0027,
+        "content_assembly": 0.2398,
+        "monetization": 0.0993,
+        "quality_write": 0.2093
+      }
+    }
+  ],
+  "timed_pages": 4,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": true,
+    "mode": "process",
+    "worker_count": 3,
+    "workers_raw": "auto",
+    "max_workers": 3,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 4,
+    "reused_pages": 0,
+    "rebuilt_pages": 4,
+    "error_pages": 0,
+    "page_work_wall_seconds": 37.7243,
+    "rebuilt_pages_per_minute": 6.3619,
+    "queued_rebuild_pages_per_minute": 6.3619,
+    "apparent_page_work_speedup": 1.6425,
+    "worker_cpu_clock": "process",
+    "worker_cpu_seconds": 45.7812,
+    "worker_process_cpu_seconds": 45.7812,
+    "worker_thread_cpu_seconds": 45.7812,
+    "worker_cpu_to_wall_ratio": 1.2136,
+    "page_work_parallel_efficiency": 0.5475,
+    "worker_cpu_per_slot": 0.4045,
+    "youtube_cache_prepare": {
+      "entries": 11,
+      "updated": false,
+      "elapsed_seconds": 0.0009
+    },
+    "process_worker_diagnostics": {
+      "completed_pages": 4,
+      "successful_pages": 4,
+      "failed_pages": 0,
+      "worker_summary": {
+        "60328": {
+          "pages": 2,
+          "successes": 2,
+          "failures": 0,
+          "total_worker_seconds": 31.1766,
+          "max_worker_seconds": 16.9767,
+          "total_worker_process_cpu_seconds": 23.1718,
+          "total_worker_thread_cpu_seconds": 23.1718,
+          "total_worker_cpu_seconds": 23.1718,
+          "last_base_name": "The_2004_USS_Nimitz_UFO_encounters_bf3960_official_confirmation_governance_61d54d"
+        },
+        "33876": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 15.4023,
+          "max_worker_seconds": 15.4023,
+          "total_worker_process_cpu_seconds": 11.0938,
+          "total_worker_thread_cpu_seconds": 11.0938,
+          "total_worker_cpu_seconds": 11.0938,
+          "last_base_name": "The_2004_USS_Nimitz_UFO_encounters_bf3960_flir1_video_evidence_03f5a6"
+        },
+        "51608": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 15.4222,
+          "max_worker_seconds": 15.4222,
+          "total_worker_process_cpu_seconds": 11.5156,
+          "total_worker_thread_cpu_seconds": 11.5156,
+          "total_worker_cpu_seconds": 11.5156,
+          "last_base_name": "The_2004_USS_Nimitz_UFO_encounters_bf3960_nimitz_intercept_accounts_e8bf89"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "The_2004_USS_Nimitz_UFO_encounters_bf3960",
+          "level": 1,
+          "success": true,
+          "worker_pid": 60328,
+          "worker_duration_seconds": 16.9767,
+          "worker_process_cpu_seconds": 11.6562,
+          "worker_thread_cpu_seconds": 11.6562,
+          "total_seconds": 16.9664,
+          "worker_started_at_utc": "2026-12-21T00:14:18.402080Z",
+          "worker_finished_at_utc": "2026-12-21T00:14:35.368549Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_2004_USS_Nimitz_UFO_encounters_bf3960_nimitz_intercept_accounts_e8bf89",
+          "level": 2,
+          "success": true,
+          "worker_pid": 51608,
+          "worker_duration_seconds": 15.4222,
+          "worker_process_cpu_seconds": 11.5156,
+          "worker_thread_cpu_seconds": 11.5156,
+          "total_seconds": 15.4116,
+          "worker_started_at_utc": "2026-12-21T00:14:31.231190Z",
+          "worker_finished_at_utc": "2026-12-21T00:14:46.642841Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_2004_USS_Nimitz_UFO_encounters_bf3960_flir1_video_evidence_03f5a6",
+          "level": 2,
+          "success": true,
+          "worker_pid": 33876,
+          "worker_duration_seconds": 15.4023,
+          "worker_process_cpu_seconds": 11.0938,
+          "worker_thread_cpu_seconds": 11.0938,
+          "total_seconds": 15.3934,
+          "worker_started_at_utc": "2026-12-21T00:14:24.637226Z",
+          "worker_finished_at_utc": "2026-12-21T00:14:40.030659Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_2004_USS_Nimitz_UFO_encounters_bf3960_official_confirmation_governance_61d54d",
+          "level": 2,
+          "success": true,
+          "worker_pid": 60328,
+          "worker_duration_seconds": 14.1999,
+          "worker_process_cpu_seconds": 11.5156,
+          "worker_thread_cpu_seconds": 11.5156,
+          "total_seconds": 14.1915,
+          "worker_started_at_utc": "2026-12-21T00:14:35.379170Z",
+          "worker_finished_at_utc": "2026-12-21T00:14:49.570667Z",
+          "result_merge_seconds": 0.0
+        }
+      ],
+      "cpu_clock": "process",
+      "worker_cpu_seconds": 45.7812,
+      "total_worker_cpu_seconds": 45.7812,
+      "worker_process_cpu_seconds": 45.7812,
+      "worker_thread_cpu_seconds": 45.7812,
+      "total_worker_process_cpu_seconds": 45.7812,
+      "total_worker_thread_cpu_seconds": 45.7812
+    }
+  }
+}

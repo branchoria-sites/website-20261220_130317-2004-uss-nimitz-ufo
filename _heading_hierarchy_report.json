@@ -1,0 +1,493 @@
+{
+  "site_id": "l1-20261220-a-nimitz-ufo",
+  "status": "measured",
+  "pages_read": 5,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "The_2004_USS_Nimitz_UFO_encounters_bf3960.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What the Nimitz UFO Case Actually Confirmed",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 807,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 9178,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 9323,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The November 2004 chronology",
+            "position": 10552,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "FLIR1: real footage, not a measurement",
+            "position": 27855,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Witnesses: agreement on the strange, disagreement on the details",
+            "position": 41105,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Radar claims and the missing logs",
+            "position": 50396,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Conventional explanations: partial fits and loose ends",
+            "position": 56314,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What official confirmation does—and does not—establish",
+            "position": 68234,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What would change the verdict",
+            "position": 81880,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 86329,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Vintage UFO TIC TAC Nautical Wall Art, UAP Ocean Poster, Sci-fi Alien USO Decor",
+            "position": 92502,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "WEAPONIZED PODCAST Season One Poster, UFO Tic Tac Jeremy Corbell George Knapp",
+            "position": 98214,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Tic Tac Encounter UFO Navy Jets Pacific 2004 AI Art Poster 24x36 Luster",
+            "position": 102984,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Vintage UFO TIC TAC Disclosure Wall Art, Sci-fi Nautical Poster, UAP Navy Decor",
+            "position": 108236,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 113080,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 17,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_2004_USS_Nimitz_UFO_encounters_bf3960_flir1_video_evidence_03f5a6.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "The Nimitz Tic Tac Video: What It Can Prove",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1022,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1167,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2345,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What FLIR1 actually shows",
+            "position": 9441,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why the ATFLIR data limits the claims",
+            "position": 19647,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Separating the video from the sighting",
+            "position": 33252,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What would turn the clip into a measurement",
+            "position": 43998,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 50066,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "WEAPONIZED PODCAST Season One Poster, UFO Tic Tac Jeremy Corbell George Knapp",
+            "position": 55771,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Vintage UFO TIC TAC Nautical Wall Art, UAP Ocean Poster, Sci-fi Alien USO Decor",
+            "position": 60557,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Tic Tac Encounter UFO Navy Jets Pacific 2004 AI Art Poster 24x36 Luster",
+            "position": 65329,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Vintage UFO TIC TAC Nautical Wall Art, UAP Ocean Poster, Sci-fi Alien USO Decor",
+            "position": 70575,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 75407,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 14,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_2004_USS_Nimitz_UFO_encounters_bf3960_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What the Nimitz UFO Case Actually Confirmed: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in What the Nimitz UFO Case Actually Confirmed",
+            "position": 65,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_2004_USS_Nimitz_UFO_encounters_bf3960_nimitz_intercept_accounts_e8bf89.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Nimitz Pilots: What They Saw and What They Did Not",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1030,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1175,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2337,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the 14 November intercept was—and was not",
+            "position": 16173,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Fravor's close visual account",
+            "position": 24511,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Dietrich's more cautious recollection",
+            "position": 34911,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Radar testimony and the missing logs",
+            "position": 39617,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the accounts agree—and where they split",
+            "position": 49497,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What would settle the 14 November questions",
+            "position": 68590,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 83387,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Tic Tac Encounter UFO Navy Jets Pacific 2004 AI Art Poster 24x36 Luster",
+            "position": 89080,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Vintage UFO TIC TAC Nautical Wall Art, UAP Ocean Poster, Sci-fi Alien USO Decor",
+            "position": 94326,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Vintage UFO TIC TAC Disclosure Wall Art, Sci-fi Nautical Poster, UAP Navy Decor",
+            "position": 100042,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "WEAPONIZED PODCAST Season One Poster, UFO Tic Tac Jeremy Corbell George Knapp",
+            "position": 104826,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 108728,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 16,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_2004_USS_Nimitz_UFO_encounters_bf3960_official_confirmation_governance_61d54d.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What the Pentagon Confirmed About the Nimitz Videos",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1040,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1185,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2343,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The 2019 and 2020 statements: authenticity, not identification",
+            "position": 11070,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "From AATIP to AARO: the policy machine the videos helped create",
+            "position": 23083,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "New reporting rules changed the paperwork, not the 2004 record",
+            "position": 37599,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the Pentagon still has not published",
+            "position": 46186,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The disputed meaning of “confirmed”",
+            "position": 63457,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 73933,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Vintage UFO TIC TAC Nautical Wall Art, UAP Ocean Poster, Sci-fi Alien USO Decor",
+            "position": 79642,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Vintage UFO TIC TAC Disclosure Wall Art, Sci-fi Nautical Poster, UAP Navy Decor",
+            "position": 84430,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "WEAPONIZED PODCAST Season One Poster, UFO Tic Tac Jeremy Corbell George Knapp",
+            "position": 89214,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Vintage UFO TIC TAC Disclosure Wall Art, Sci-fi Nautical Poster, UAP Navy Decor",
+            "position": 94470,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 99314,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

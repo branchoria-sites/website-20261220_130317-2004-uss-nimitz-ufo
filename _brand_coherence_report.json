@@ -1,0 +1,19 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Nimitz UFO Case",
+ "brand_tokens_searched": [
+  "nimitz",
+  "ufo",
+  "case"
+ ],
+ "full_phrase_match_count": 6,
+ "generated_at": "2026-12-21T00:15:12",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...s=\"home-structure-intro-title\">what the nimitz ufo case actually confirmed</h1> <p class=\"h...\"; pages/The_2004_USS_Nimitz_UFO_encounters_bf3960.md: \"...rl }}\" alt=\"overview image for what the nimitz ufo case actually confirmed\" width=\"1344\" height...\"; pages/The_2004_USS_Nimitz_UFO_encounters_bf3960_flir1_video_evidence_03f5a6.md: \"...ss=\"article-branch-link-short\">what the nimitz ufo case actually confirmed</span></a></li>...\"; pages/The_2004_USS_Nimitz_UFO_encounters_bf3960_index.md: \"## explore topics in what the nimitz ufo case actually confirmed the following pages...\"; pages/The_2004_USS_Nimitz_UFO_encounters_bf3960_nimitz_intercept_accounts_e8bf89.md: \"...ss=\"article-branch-link-short\">what the nimitz ufo case actually confirmed</span></a></li>...\"; +1 more",
+ "page_sources_scanned": 6,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 0,
+ "verdict": "coherent",
+ "warning": false
+}

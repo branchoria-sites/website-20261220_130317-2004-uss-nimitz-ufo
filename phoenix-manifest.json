@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "l1-20261220-a-nimitz-ufo",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "Nimitz UFO Case",
+    "canonical_url": "https://branchoria-sites.github.io",
+    "description": "Practical guides on Nimitz UFO Case, organized for fast browsing and comparison.",
+    "primary_focus_id": "ufo",
+    "focus_ids": [
+      "ufo",
+      "history"
+    ],
+    "primary_topic_ids": [],
+    "primary_subject_ids": [
+      "event:uss-nimitz-ufo-encounters"
+    ]
+  },
+  "release_id": "release-da02ab88b8852c1dec67",
+  "previous_release_id": "",
+  "generated_at": "2026-12-21T00:14:50Z",
+  "entity_entrypoints": [
+    {
+      "entity_id": "event:uss-nimitz-ufo-encounters",
+      "page_id": "l1-20261220-a-nimitz-ufo:page:7104663a347ef680d7aeb090",
+      "role": "canonical_subject_entrypoint"
+    }
+  ],
+  "pages": [
+    {
+      "id": "l1-20261220-a-nimitz-ufo:page:7104663a347ef680d7aeb090",
+      "logical_id": "the-2004-uss-nimitz-ufo-encounters-bf3960",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/what-the-nimitz-ufo-case-actually/",
+      "title": "What the Nimitz UFO Case Actually Confirmed",
+      "summary": "The 2004 USS Nimitz encounters are a cluster of radar contacts, visual reports and one short infrared video recorded in the Pacific off southern California and northern Mexico.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "the-2004-uss-nimitz-ufo-encounters"
+      ],
+      "entities": [],
+      "entity_ids": [
+        "event:uss-nimitz-ufo-encounters"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:da55aa6ff6d6ef32f312cee6193dd0e75e74d502df8874d49aab5c7921390054",
+      "reconciliation_fingerprint": "sha256:d3967275bf77caf9b4c9080500a7fd28996eb031e0239a118978f426add76f27",
+      "updated_at": "2026-12-21T00:14:32Z",
+      "primary_entity_ids": [
+        "event:uss-nimitz-ufo-encounters"
+      ],
+      "entity_entrypoint_ids": [
+        "event:uss-nimitz-ufo-encounters"
+      ]
+    },
+    {
+      "id": "l1-20261220-a-nimitz-ufo:page:3638938b4ade8382281bfec9",
+      "logical_id": "the-2004-uss-nimitz-ufo-encounters-bf3960-flir1-video-evidence-03f5a6",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/the-nimitz-tic-tac-video/",
+      "title": "FLIR 1 Video",
+      "summary": "The authentic FLIR1 video records an unidentified infrared contact, but its lack of range and sensor context limits what it can prove.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-a-nimitz-ufo:page:7104663a347ef680d7aeb090"
+      },
+      "tags": [
+        "the-2004-uss-nimitz-ufo-encounters",
+        "flir-1-video"
+      ],
+      "entities": [],
+      "entity_ids": [
+        "event:uss-nimitz-ufo-encounters"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:8714af0967cdd37c3b268df8451c1fcc02138de025f3bbb11fe859438720afdc",
+      "reconciliation_fingerprint": "sha256:95ac40f7b0d93ee87ad69ffc590d38d73b2e0cf393bbdd27e453a0dd2a6cd8dd",
+      "updated_at": "2026-12-21T00:14:38Z",
+      "contextual_entity_ids": [
+        "event:uss-nimitz-ufo-encounters"
+      ]
+    },
+    {
+      "id": "l1-20261220-a-nimitz-ufo:page:e5ebfc6c375b47b62f536b57",
+      "logical_id": "the-2004-uss-nimitz-ufo-encounters-bf3960:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "https://branchoria-sites.github.io/what-the-nimitz-ufo-case-actually-confirmed/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of What the Nimitz UFO Case Actually Confirmed, covering FLIR 1 Video, Intercept Accounts and Official Confirmation.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-a-nimitz-ufo:page:7104663a347ef680d7aeb090"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [
+        "event:uss-nimitz-ufo-encounters"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:c730f2f712b94d726b5c61d21eaa383db2bb78eb916af352832af1006d1c9a25",
+      "reconciliation_fingerprint": "sha256:d9d15e0f32fd72e30ee35e740cb11918ed6c479c04bba2710c1d4e7b1429ce5b",
+      "updated_at": "2026-12-21",
+      "contextual_entity_ids": [
+        "event:uss-nimitz-ufo-encounters"
+      ]
+    },
+    {
+      "id": "l1-20261220-a-nimitz-ufo:page:d86eb07e237ebd6823299529",
+      "logical_id": "the-2004-uss-nimitz-ufo-encounters-bf3960-nimitz-intercept-accounts-e8bf89",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/nimitz-pilots-what-they-saw/",
+      "title": "Intercept Accounts",
+      "summary": "Pilot and radar accounts agree on an unexplained contact but diverge on its movement, range and the later sensor chase.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-a-nimitz-ufo:page:7104663a347ef680d7aeb090"
+      },
+      "tags": [
+        "the-2004-uss-nimitz-ufo-encounters",
+        "intercept-accounts"
+      ],
+      "entities": [],
+      "entity_ids": [
+        "event:uss-nimitz-ufo-encounters"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:529f4d27360ffe1528227f36991e5ec202270684a1e923a18ac2e67de9686dd0",
+      "reconciliation_fingerprint": "sha256:5e758373efb3acc12b3a24f00453d3831d450d73fc98e66aa5fdae6d4a130ad3",
+      "updated_at": "2026-12-21T00:14:45Z",
+      "contextual_entity_ids": [
+        "event:uss-nimitz-ufo-encounters"
+      ]
+    },
+    {
+      "id": "l1-20261220-a-nimitz-ufo:page:f297e137cf504e6cb0728978",
+      "logical_id": "the-2004-uss-nimitz-ufo-encounters-bf3960-official-confirmation-governance-61d54d",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/what-the-pentagon-confirmed/",
+      "title": "Official Confirmation",
+      "summary": "The Navy authenticated the Nimitz videos and later set up formal UAP reporting, but never publicly identified the object.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-a-nimitz-ufo:page:7104663a347ef680d7aeb090"
+      },
+      "tags": [
+        "the-2004-uss-nimitz-ufo-encounters",
+        "official-confirmation"
+      ],
+      "entities": [],
+      "entity_ids": [
+        "event:uss-nimitz-ufo-encounters"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:bf14516759ce102168d99cfcd4b779eac10371037f92593787cb791998e4d0aa",
+      "reconciliation_fingerprint": "sha256:df399e25f3fb54426c26a8877d8b644f89c91b2406647c309ae62e6b58d5b81f",
+      "updated_at": "2026-12-21T00:14:49Z",
+      "contextual_entity_ids": [
+        "event:uss-nimitz-ufo-encounters"
+      ]
+    }
+  ]
+}

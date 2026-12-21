@@ -1,0 +1,1315 @@
+{
+ "nodes": [
+  {
+   "id": "/what-the-nimitz-ufo-case-actually/",
+   "label": "What the Nimitz UFO Case Actually Confirmed",
+   "kind": "page",
+   "words": 2097
+  },
+  {
+   "id": "/the-nimitz-tic-tac-video/",
+   "label": "The Nimitz Tic Tac Video: What It Can Prove",
+   "kind": "page",
+   "words": 1168
+  },
+  {
+   "id": "/nimitz-pilots-what-they-saw/",
+   "label": "Nimitz Pilots: What They Saw and What They Did Not",
+   "kind": "page",
+   "words": 1512
+  },
+  {
+   "id": "/what-the-pentagon-confirmed/",
+   "label": "What the Pentagon Confirmed About the Nimitz Videos",
+   "kind": "page",
+   "words": 1824
+  }
+ ],
+ "edges": [
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "/nimitz-pilots-what-they-saw/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "/the-nimitz-tic-tac-video/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "/what-the-pentagon-confirmed/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167741/fa-18ef-super-hornet/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.navair.navy.mil/product/AN-ASQ-228-ATFLIR",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.aaro.mil/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.congress.gov/bill/116th-congress/senate-bill/1790",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.congress.gov/bill/117th-congress/house-bill/4350",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2023.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2022.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://armedservices.house.gov/hearing/unidentified-aerial-phenomena-implications-national-security/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Unidentified%20Aerial%20Phenomena/UAP%20Reporting%20Requirements.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-nimitz-ufo-case-actually/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "/nimitz-pilots-what-they-saw/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "/what-the-nimitz-ufo-case-actually/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "/what-the-pentagon-confirmed/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.navair.navy.mil/product/AN-ASQ-228-ATFLIR",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.navair.navy.mil/product/AN-ASQ-228-ATFLIR",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167741/fa-18ef-super-hornet/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-nimitz-tic-tac-video/",
+   "target": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "/the-nimitz-tic-tac-video/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "/what-the-nimitz-ufo-case-actually/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "/what-the-pentagon-confirmed/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167741/fa-18ef-super-hornet/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.navair.navy.mil/product/F-A-18E-F-Super-Hornet",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.washingtonpost.com/national-security/2021/05/17/ufo-navy-pilots/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.navair.navy.mil/product/AN-ASQ-228-ATFLIR",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.washingtonpost.com/national-security/2021/05/17/ufo-navy-pilots/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.washingtonpost.com/national-security/2021/05/17/ufo-navy-pilots/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2022.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2023.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.washingtonpost.com/national-security/2021/05/17/ufo-navy-pilots/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://armedservices.house.gov/hearing/unidentified-aerial-phenomena-implications-national-security/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.armed-services.senate.gov/hearings/21-05-17-unidentified-aerial-phenomena-and-national-security",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Unidentified%20Aerial%20Phenomena/UAP%20Reporting%20Requirements.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2022.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2023.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.aaro.mil/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nimitz-pilots-what-they-saw/",
+   "target": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "/nimitz-pilots-what-they-saw/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "/the-nimitz-tic-tac-video/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "/what-the-nimitz-ufo-case-actually/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.defense.gov/Spotlights/Unidentified-Aerial-Phenomena-Task-Force/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.aaro.mil/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.theblackvault.com/documentarchive/advanced-aerospace-weapon-system-applications-program-aawsap/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.defense.gov/Spotlights/Unidentified-Aerial-Phenomena-Task-Force/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.congress.gov/bill/116th-congress/house-bill/6395",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.aaro.mil/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.congress.gov/bill/117th-congress/house-bill/4350",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.congress.gov/bill/117th-congress/house-bill/4350",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.congress.gov/bill/117th-congress/house-bill/7776",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.congress.gov/bill/118th-congress/house-bill/2670",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Unidentified%20Aerial%20Phenomena/UAP%20Reporting%20Requirements.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Unidentified%20Aerial%20Phenomena/UAP%20Reporting%20Requirements.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.aaro.mil/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2022.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2023.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.armed-services.senate.gov/hearings/21-05-17-unidentified-aerial-phenomena-and-national-security",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://armedservices.house.gov/hearing/unidentified-aerial-phenomena-implications-national-security/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/3700074/aaro-releases-findings-on-us-government-uap-programs/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.defense.gov/Spotlights/Unidentified-Aerial-Phenomena-Task-Force/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.aaro.mil/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-the-pentagon-confirmed/",
+   "target": "https://www.congress.gov/bill/117th-congress/house-bill/4350",
+   "kind": "cites"
+  }
+ ]
+}

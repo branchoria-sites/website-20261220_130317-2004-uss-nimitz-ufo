@@ -1,0 +1,2950 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 4,
+ "source_count": 34,
+ "pages": [
+  {
+   "url": "/what-the-nimitz-ufo-case-actually/",
+   "title": "What the Nimitz UFO Case Actually Confirmed",
+   "description": "The 2004 USS Nimitz encounters are a cluster of radar contacts, visual reports and one short infrared video recorded in the Pacific off southern California...",
+   "word_count": 2097,
+   "section_count": 9,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The November 2004 chronology"
+    },
+    {
+     "level": 2,
+     "text": "FLIR1: real footage, not a measurement"
+    },
+    {
+     "level": 2,
+     "text": "Witnesses: agreement on the strange, disagreement on the details"
+    },
+    {
+     "level": 2,
+     "text": "Radar claims and the missing logs"
+    },
+    {
+     "level": 2,
+     "text": "Conventional explanations: partial fits and loose ends"
+    },
+    {
+     "level": 2,
+     "text": "What official confirmation does—and does not—establish"
+    },
+    {
+     "level": 2,
+     "text": "What would change the verdict"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 73,
+   "unique_sources": 25,
+   "modality_counts": {
+    "statement": 70,
+    "reported_fact": 25,
+    "inference": 6,
+    "speculation": 2
+   }
+  },
+  {
+   "url": "/the-nimitz-tic-tac-video/",
+   "title": "The Nimitz Tic Tac Video: What It Can Prove",
+   "description": "The authentic FLIR1 video records an unidentified infrared contact, but its lack of range and sensor context limits what it can prove.",
+   "word_count": 1168,
+   "section_count": 6,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What FLIR1 actually shows"
+    },
+    {
+     "level": 2,
+     "text": "Why the ATFLIR data limits the claims"
+    },
+    {
+     "level": 2,
+     "text": "Separating the video from the sighting"
+    },
+    {
+     "level": 2,
+     "text": "What would turn the clip into a measurement"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 39,
+   "unique_sources": 15,
+   "modality_counts": {
+    "inference": 8,
+    "reported_fact": 9,
+    "statement": 35,
+    "speculation": 2
+   }
+  },
+  {
+   "url": "/nimitz-pilots-what-they-saw/",
+   "title": "Nimitz Pilots: What They Saw and What They Did Not",
+   "description": "Pilot and radar accounts agree on an unexplained contact but diverge on its movement, range and the later sensor chase.",
+   "word_count": 1512,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What the 14 November intercept was—and was not"
+    },
+    {
+     "level": 2,
+     "text": "Fravor's close visual account"
+    },
+    {
+     "level": 2,
+     "text": "Dietrich's more cautious recollection"
+    },
+    {
+     "level": 2,
+     "text": "Radar testimony and the missing logs"
+    },
+    {
+     "level": 2,
+     "text": "Where the accounts agree—and where they split"
+    },
+    {
+     "level": 2,
+     "text": "What would settle the 14 November questions"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 74,
+   "unique_sources": 25,
+   "modality_counts": {
+    "inference": 11,
+    "statement": 46,
+    "reported_fact": 6
+   }
+  },
+  {
+   "url": "/what-the-pentagon-confirmed/",
+   "title": "What the Pentagon Confirmed About the Nimitz Videos",
+   "description": "The Navy authenticated the Nimitz videos and later set up formal UAP reporting, but never publicly identified the object.",
+   "word_count": 1824,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The 2019 and 2020 statements: authenticity, not identification"
+    },
+    {
+     "level": 2,
+     "text": "From AATIP to AARO: the policy machine the videos helped create"
+    },
+    {
+     "level": 2,
+     "text": "New reporting rules changed the paperwork, not the 2004 record"
+    },
+    {
+     "level": 2,
+     "text": "What the Pentagon still has not published"
+    },
+    {
+     "level": 2,
+     "text": "The disputed meaning of “confirmed”"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 59,
+   "unique_sources": 24,
+   "modality_counts": {
+    "statement": 59,
+    "reported_fact": 15,
+    "inference": 8,
+    "disputed": 1,
+    "speculation": 1
+   }
+  }
+ ],
+ "sources": [
+  {
+   "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+   "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026",
+   "domain": "nytimes.com",
+   "cited_by": 23
+  },
+  {
+   "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026",
+   "domain": "defense.gov",
+   "cited_by": 22
+  },
+  {
+   "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+   "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026",
+   "domain": "theblackvault.com",
+   "cited_by": 21
+  },
+  {
+   "href": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+   "label": "“The Navy Pilot Who Filmed the ‘Tic Tac’ UFO Speaks Out”, New York Magazine, December 2019. https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html Accessed December 21, 2026",
+   "domain": "nymag.com",
+   "cited_by": 15
+  },
+  {
+   "href": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+   "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The New York Times, 26 September 2019. https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html Accessed December 21, 2026",
+   "domain": "nytimes.com",
+   "cited_by": 14
+  },
+  {
+   "href": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+   "label": "“2004 USS Nimitz Tic Tac UAP FLIR1 Video Analysis”, Metabunk. https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/ Accessed December 21, 2026",
+   "domain": "metabunk.org",
+   "cited_by": 14
+  },
+  {
+   "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+   "label": "“Preliminary Assessment: Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 25 June 2021. https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf Accessed December 21, 2026",
+   "domain": "dni.gov",
+   "cited_by": 13
+  },
+  {
+   "href": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+   "label": "“Episode 26: Cmdr David Fravor”, Fighter Pilot Podcast. https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/ Accessed December 21, 2026",
+   "domain": "fighterpilotpodcast.com",
+   "cited_by": 12
+  },
+  {
+   "href": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+   "label": "“Historical Record Report Volume 1”, All-domain Anomaly Resolution Office, 8 March 2024. https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF Accessed December 21, 2026",
+   "domain": "media.defense.gov",
+   "cited_by": 12
+  },
+  {
+   "href": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+   "label": "“UFOs: What does the government know? Alex Dietrich interview”, CBS News, 16 May 2021. https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/ Accessed December 21, 2026",
+   "domain": "cbsnews.com",
+   "cited_by": 11
+  },
+  {
+   "href": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+   "label": "“Glowing Auras and ‘Black Money’: The Pentagon’s Mysterious U.F.O. Program”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html Accessed December 21, 2026",
+   "domain": "nytimes.com",
+   "cited_by": 8
+  },
+  {
+   "href": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+   "label": "“AN/ASQ-228 Advanced Targeting Forward-Looking Infrared (ATFLIR)”, US Navy fact file. https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/ Accessed December 21, 2026",
+   "domain": "navy.mil",
+   "cited_by": 8
+  },
+  {
+   "href": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+   "label": "“Unidentified Aerial Phenomena”, US Navy FOIA Reading Room. https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx Accessed December 21, 2026",
+   "domain": "secnav.navy.mil",
+   "cited_by": 8
+  },
+  {
+   "href": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf",
+   "label": "“UAP Independent Study Team Final Report”, NASA, 14 September 2023. https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf Accessed December 21, 2026",
+   "domain": "science.nasa.gov",
+   "cited_by": 6
+  },
+  {
+   "href": "https://www.aaro.mil/",
+   "label": "“Unidentified Anomalous Phenomena”, All-domain Anomaly Resolution Office. https://www.aaro.mil/ Accessed December 21, 2026",
+   "domain": "aaro.mil",
+   "cited_by": 6
+  },
+  {
+   "href": "https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/",
+   "label": "“Unidentified Anomalous Phenomena: Implications on National Security, Public Safety, and Government Transparency”, House Oversight Committee hearing, 26 July 2023. https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/ Accessed December 21, 2026",
+   "domain": "oversight.house.gov",
+   "cited_by": 5
+  },
+  {
+   "href": "https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/",
+   "label": "“DOD Announces Establishment of Unidentified Aerial Phenomena Task Force”, US Department of Defense, 14 August 2020. https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/ Accessed December 21, 2026",
+   "domain": "defense.gov",
+   "cited_by": 5
+  },
+  {
+   "href": "https://www.navair.navy.mil/product/AN-ASQ-228-ATFLIR",
+   "label": "“AN/ASQ-228 ATFLIR”, Naval Air Systems Command. https://www.navair.navy.mil/product/AN-ASQ-228-ATFLIR Accessed December 21, 2026",
+   "domain": "navair.navy.mil",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.congress.gov/bill/117th-congress/house-bill/4350",
+   "label": "“National Defense Authorization Act for Fiscal Year 2022”, US Congress. https://www.congress.gov/bill/117th-congress/house-bill/4350 Accessed December 21, 2026",
+   "domain": "congress.gov",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2023.pdf",
+   "label": "“Annual Report on Unidentified Anomalous Phenomena”, Office of the Director of National Intelligence, 2023. https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2023.pdf Accessed December 21, 2026",
+   "domain": "dni.gov",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2022.pdf",
+   "label": "“Annual Report on Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 2022. https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2022.pdf Accessed December 21, 2026",
+   "domain": "dni.gov",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Unidentified%20Aerial%20Phenomena/UAP%20Reporting%20Requirements.pdf",
+   "label": "“UAP Reporting Requirements”, Secretary of the Navy, 2020. https://www.secnav.navy.mil/foia/readingroom/HotTopics/Unidentified%20Aerial%20Phenomena/UAP%20Reporting%20Requirements.pdf Accessed December 21, 2026",
+   "domain": "secnav.navy.mil",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.washingtonpost.com/national-security/2021/05/17/ufo-navy-pilots/",
+   "label": "“Navy pilots describe encounters with UFOs”, The Washington Post, 17 May 2021. https://www.washingtonpost.com/national-security/2021/05/17/ufo-navy-pilots/ Accessed December 21, 2026",
+   "domain": "washingtonpost.com",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167741/fa-18ef-super-hornet/",
+   "label": "“F/A-18E/F Super Hornet”, US Navy fact file. https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167741/fa-18ef-super-hornet/ Accessed December 21, 2026",
+   "domain": "navy.mil",
+   "cited_by": 3
+  },
+  {
+   "href": "https://armedservices.house.gov/hearing/unidentified-aerial-phenomena-implications-national-security/",
+   "label": "“Unidentified Aerial Phenomena: Implications for National Security”, House Armed Services Committee hearing, 17 May 2022. https://armedservices.house.gov/hearing/unidentified-aerial-phenomena-implications-national-security/ Accessed December 21, 2026",
+   "domain": "armedservices.house.gov",
+   "cited_by": 3
+  },
+  {
+   "href": "https://www.defense.gov/Spotlights/Unidentified-Aerial-Phenomena-Task-Force/",
+   "label": "“Unidentified Aerial Phenomena Task Force”, US Department of Defense. https://www.defense.gov/Spotlights/Unidentified-Aerial-Phenomena-Task-Force/ Accessed December 21, 2026",
+   "domain": "defense.gov",
+   "cited_by": 3
+  },
+  {
+   "href": "https://www.armed-services.senate.gov/hearings/21-05-17-unidentified-aerial-phenomena-and-national-security",
+   "label": "“Unidentified Aerial Phenomena and National Security”, Senate Armed Services Committee hearing, 17 May 2021. https://www.armed-services.senate.gov/hearings/21-05-17-unidentified-aerial-phenomena-and-national-security Accessed December 21, 2026",
+   "domain": "armed-services.senate.gov",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.congress.gov/bill/116th-congress/senate-bill/1790",
+   "label": "“National Defense Authorization Act for Fiscal Year 2020”, US Congress. https://www.congress.gov/bill/116th-congress/senate-bill/1790 Accessed December 21, 2026",
+   "domain": "congress.gov",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.navair.navy.mil/product/F-A-18E-F-Super-Hornet",
+   "label": "“F/A-18E/F Super Hornet”, Naval Air Systems Command. https://www.navair.navy.mil/product/F-A-18E-F-Super-Hornet Accessed December 21, 2026",
+   "domain": "navair.navy.mil",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.theblackvault.com/documentarchive/advanced-aerospace-weapon-system-applications-program-aawsap/",
+   "label": "“Advanced Aerospace Weapon System Applications Program”, Defense Intelligence Agency documents via The Black Vault. https://www.theblackvault.com/documentarchive/advanced-aerospace-weapon-system-applications-program-aawsap/ Accessed December 21, 2026",
+   "domain": "theblackvault.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.congress.gov/bill/116th-congress/house-bill/6395",
+   "label": "“National Defense Authorization Act for Fiscal Year 2021”, US Congress. https://www.congress.gov/bill/116th-congress/house-bill/6395 Accessed December 21, 2026",
+   "domain": "congress.gov",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.congress.gov/bill/117th-congress/house-bill/7776",
+   "label": "“National Defense Authorization Act for Fiscal Year 2023”, US Congress. https://www.congress.gov/bill/117th-congress/house-bill/7776 Accessed December 21, 2026",
+   "domain": "congress.gov",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.congress.gov/bill/118th-congress/house-bill/2670",
+   "label": "“National Defense Authorization Act for Fiscal Year 2024”, US Congress. https://www.congress.gov/bill/118th-congress/house-bill/2670 Accessed December 21, 2026",
+   "domain": "congress.gov",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.defense.gov/News/Releases/Release/Article/3700074/aaro-releases-findings-on-us-government-uap-programs/",
+   "label": "“AARO Releases Findings on U.S. Government UAP Programs”, US Department of Defense, 8 March 2024. https://www.defense.gov/News/Releases/Release/Article/3700074/aaro-releases-findings-on-us-government-uap-programs/ Accessed December 21, 2026",
+   "domain": "defense.gov",
+   "cited_by": 1
+  }
+ ],
+ "claims": [
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "It does not establish that the object was extraterrestrial, that its reported performance was measured, or that all the radar contacts and visual sightings were the same object.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+     "domain": "nytimes.com",
+     "label": "“Glowing Auras and ‘Black Money’: The Pentagon’s Mysterious U.F.O. Program”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+     "domain": "nytimes.com",
+     "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The New York Times, 26 September 2019. https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "The harder questions—range, speed, altitude, sensor behaviour, and whether a conventional object could account for the reports—remain unresolved in public.",
+   "modality": "statement",
+   "markers": [
+    3,
+    4,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+     "domain": "nytimes.com",
+     "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The New York Times, 26 September 2019. https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+     "domain": "dni.gov",
+     "label": "“Preliminary Assessment: Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 25 June 2021. https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "The Nimitz was accompanied by the Aegis cruiser Princeton, which became the controlling radar ship for the intercept.",
+   "modality": "statement",
+   "markers": [
+    2,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+     "domain": "fighterpilotpodcast.com",
+     "label": "“Episode 26: Cmdr David Fravor”, Fighter Pilot Podcast. https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "Those accounts come from interviews given years afterwards; the raw radar logs have not been publicly released.",
+   "modality": "reported_fact",
+   "markers": [
+    11,
+    15
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+     "domain": "fighterpilotpodcast.com",
+     "label": "“Episode 26: Cmdr David Fravor”, Fighter Pilot Podcast. https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "He said it climbed, mirrored his turn, and then accelerated away “like nothing I’ve ever seen.”",
+   "modality": "statement",
+   "markers": [
+    2,
+    11,
+    21
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+     "domain": "fighterpilotpodcast.com",
+     "label": "“Episode 26: Cmdr David Fravor”, Fighter Pilot Podcast. https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167741/fa-18ef-super-hornet/",
+     "domain": "navy.mil",
+     "label": "“F/A-18E/F Super Hornet”, US Navy fact file. https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167741/fa-18ef-super-hornet/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "That detail is one of the most striking parts of his account, but it rests on his recollection of what a radar controller told him in the cockpit, not on a released radar track.",
+   "modality": "reported_fact",
+   "markers": [
+    11
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+     "domain": "fighterpilotpodcast.com",
+     "label": "“Episode 26: Cmdr David Fravor”, Fighter Pilot Podcast. https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "Intermittent radar contacts reported by the Princeton over several days before 14 November. The 14 November visual intercept by Fravor and Dietrich, with Fravor reporting close observation and unusual movement. A later sortie by another VFA-41 crew, which recorded FLIR1. Official confirmation of the video’s authenticity in 2019–2020, without an official identification of the object.",
+   "modality": "reported_fact",
+   "markers": [
+    2,
+    3,
+    4,
+    11,
+    12,
+    13,
+    15
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+     "domain": "nytimes.com",
+     "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The New York Times, 26 September 2019. https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+     "domain": "fighterpilotpodcast.com",
+     "label": "“Episode 26: Cmdr David Fravor”, Fighter Pilot Podcast. https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+     "domain": "cbsnews.com",
+     "label": "“UFOs: What does the government know? Alex Dietrich interview”, CBS News, 16 May 2021. https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+     "domain": "nymag.com",
+     "label": "“The Navy Pilot Who Filmed the ‘Tic Tac’ UFO Speaks Out”, New York Magazine, December 2019. https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "The ATFLIR is a real sensor used for target tracking and identification, and it can produce a magnified image in which a distant object appears as a bright shape with little visible detail.",
+   "modality": "statement",
+   "markers": [
+    22,
+    27
+   ],
+   "refs": [
+    {
+     "marker": 22,
+     "href": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+     "domain": "navy.mil",
+     "label": "“AN/ASQ-228 Advanced Targeting Forward-Looking Infrared (ATFLIR)”, US Navy fact file. https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 27,
+     "href": "https://www.navair.navy.mil/product/AN-ASQ-228-ATFLIR",
+     "domain": "navair.navy.mil",
+     "label": "“AN/ASQ-228 ATFLIR”, Naval Air Systems Command. https://www.navair.navy.mil/product/AN-ASQ-228-ATFLIR Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "Those data would be needed to turn the image into a measurement of size or performance.",
+   "modality": "statement",
+   "markers": [
+    3,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+     "domain": "nytimes.com",
+     "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The New York Times, 26 September 2019. https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+     "domain": "metabunk.org",
+     "label": "“2004 USS Nimitz Tic Tac UAP FLIR1 Video Analysis”, Metabunk. https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "It said the videos were authentic and that “the aerial phenomena observed in the videos remain characterized as ‘unidentified’.” It did not say the object was exotic, nor did it endorse any particular speed or altitude claim.",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "It was recorded on a later flight by a different crew. The video does not show an object emerging from the sea.",
+   "modality": "reported_fact",
+   "markers": [
+    13
+   ],
+   "refs": [
+    {
+     "marker": 13,
+     "href": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+     "domain": "nymag.com",
+     "label": "“The Navy Pilot Who Filmed the ‘Tic Tac’ UFO Speaks Out”, New York Magazine, December 2019. https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "Claims about a “splash” or underwater origin come from witness description and later interpretation, not from the released clip. The Gimbal and Go Fast videos are not part of the 2004 Nimitz event.",
+   "modality": "inference",
+   "markers": [
+    13,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 13,
+     "href": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+     "domain": "nymag.com",
+     "label": "“The Navy Pilot Who Filmed the ‘Tic Tac’ UFO Speaks Out”, New York Magazine, December 2019. https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+     "domain": "metabunk.org",
+     "label": "“2004 USS Nimitz Tic Tac UAP FLIR1 Video Analysis”, Metabunk. https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "They came from later US Navy encounters and were released alongside FLIR1 in 2020.",
+   "modality": "reported_fact",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+     "domain": "nytimes.com",
+     "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The New York Times, 26 September 2019. https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "Those are not proofs that the object was mundane, but they show why the clip alone cannot settle the case.",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": [
+    {
+     "marker": 14,
+     "href": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+     "domain": "metabunk.org",
+     "label": "“2004 USS Nimitz Tic Tac UAP FLIR1 Video Analysis”, Metabunk. https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "She has also cautioned against jumping from “unidentified” to “extraterrestrial.”",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+     "domain": "cbsnews.com",
+     "label": "“UFOs: What does the government know? Alex Dietrich interview”, CBS News, 16 May 2021. https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "He has repeated that account in interviews and before Congress.",
+   "modality": "statement",
+   "markers": [
+    11,
+    19
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+     "domain": "fighterpilotpodcast.com",
+     "label": "“Episode 26: Cmdr David Fravor”, Fighter Pilot Podcast. https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 19,
+     "href": "https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/",
+     "domain": "oversight.house.gov",
+     "label": "“Unidentified Anomalous Phenomena: Implications on National Security, Public Safety, and Government Transparency”, House Oversight Committee hearing, 26 July 2023. https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "He has resisted the idea that the video is proof of extraordinary technology and has noted that a sensor image without range and other context is easy to overread.",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": [
+    {
+     "marker": 13,
+     "href": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+     "domain": "nymag.com",
+     "label": "“The Navy Pilot Who Filmed the ‘Tic Tac’ UFO Speaks Out”, New York Magazine, December 2019. https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "No complete set of Princeton radar tapes, system logs or controller transcripts has been released, so the radar story cannot be independently reconstructed.",
+   "modality": "reported_fact",
+   "markers": [
+    15
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "The fair reading is that the witnesses describe a genuinely puzzling event, while the exact altitude, size, duration and motion remain uncertain.",
+   "modality": "statement",
+   "markers": [
+    11,
+    12,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+     "domain": "fighterpilotpodcast.com",
+     "label": "“Episode 26: Cmdr David Fravor”, Fighter Pilot Podcast. https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+     "domain": "cbsnews.com",
+     "label": "“UFOs: What does the government know? Alex Dietrich interview”, CBS News, 16 May 2021. https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+     "domain": "metabunk.org",
+     "label": "“2004 USS Nimitz Tic Tac UAP FLIR1 Video Analysis”, Metabunk. https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "If those descriptions were confirmed by raw data, they would be hard to explain with balloons, birds or ordinary aircraft.",
+   "modality": "reported_fact",
+   "markers": [
+    11,
+    15
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+     "domain": "fighterpilotpodcast.com",
+     "label": "“Episode 26: Cmdr David Fravor”, Fighter Pilot Podcast. https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "Freedom of Information Act collections, including those maintained by The Black Vault, have gathered related documents and statements, but not the full instrumental record.",
+   "modality": "statement",
+   "markers": [
+    15,
+    16
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 16,
+     "href": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+     "domain": "secnav.navy.mil",
+     "label": "“Unidentified Aerial Phenomena”, US Navy FOIA Reading Room. https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "It does mean that public claims about radar performance should be treated as witness testimony rather than measurements.",
+   "modality": "inference",
+   "markers": [
+    15
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "The difficulty is that the Nimitz case also involves visual reports from two fighters and an infrared video, so a radar artefact alone would not explain everything.",
+   "modality": "statement",
+   "markers": [
+    7,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+     "domain": "media.defense.gov",
+     "label": "“Historical Record Report Volume 1”, All-domain Anomaly Resolution Office, 8 March 2024. https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF Accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+     "domain": "metabunk.org",
+     "label": "“2004 USS Nimitz Tic Tac UAP FLIR1 Video Analysis”, Metabunk. https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "Without range and speed data, the possibility cannot be excluded.",
+   "modality": "statement",
+   "markers": [
+    6,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf",
+     "domain": "science.nasa.gov",
+     "label": "“UAP Independent Study Team Final Report”, NASA, 14 September 2023. https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+     "domain": "metabunk.org",
+     "label": "“2004 USS Nimitz Tic Tac UAP FLIR1 Video Analysis”, Metabunk. https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "This is a serious challenge to treating the video as a measurement, but it does not by itself explain the visual reports from Fravor and Dietrich.",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": [
+    {
+     "marker": 14,
+     "href": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+     "domain": "metabunk.org",
+     "label": "“2004 USS Nimitz Tic Tac UAP FLIR1 Video Analysis”, Metabunk. https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "This explanation is plausible for individual details, but it is harder to apply to the core claim that multiple crew members saw something unusual on the same sortie.",
+   "modality": "statement",
+   "markers": [
+    12,
+    15
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+     "domain": "cbsnews.com",
+     "label": "“UFOs: What does the government know? Alex Dietrich interview”, CBS News, 16 May 2021. https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "NASA’s 2023 study reached a similar conclusion and called for better sensor data and reporting. The All-domain Anomaly Resolution Office (AARO) has emphasised that historical cases are often underdocumented.",
+   "modality": "statement",
+   "markers": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+     "domain": "dni.gov",
+     "label": "“Preliminary Assessment: Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 25 June 2021. https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf",
+     "domain": "science.nasa.gov",
+     "label": "“UAP Independent Study Team Final Report”, NASA, 14 September 2023. https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+     "domain": "media.defense.gov",
+     "label": "“Historical Record Report Volume 1”, All-domain Anomaly Resolution Office, 8 March 2024. https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF Accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.aaro.mil/",
+     "domain": "aaro.mil",
+     "label": "“Unidentified Anomalous Phenomena”, All-domain Anomaly Resolution Office. https://www.aaro.mil/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "That story made the Nimitz encounter public, but AATIP was not a public Nimitz investigation, and no AATIP report on the event has been released.",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+     "domain": "nytimes.com",
+     "label": "“Glowing Auras and ‘Black Money’: The Pentagon’s Mysterious U.F.O. Program”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "Those statements are often summarised as “the Navy confirmed UFOs.” The accurate summary is narrower: the videos are authentic, and the objects in them were not identified.",
+   "modality": "reported_fact",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+     "domain": "nytimes.com",
+     "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The New York Times, 26 September 2019. https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "The Department of Defense established the Unidentified Aerial Phenomena Task Force in 2020, Congress required intelligence reporting through the annual defence authorisation Acts, and AARO was created to coordinate investigations. The Director of National Intelligence’s 2021 preliminary assessment found no evidence of extraterrestrial technology and stressed the shortage of high-quality data. Later annual reports and congressional hearings have continued that pattern: more reporting, more coordination, but no public resolution of the Nimitz object.",
+   "modality": "reported_fact",
+   "markers": [
+    5,
+    9,
+    10,
+    17,
+    18,
+    19,
+    24,
+    25
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+     "domain": "dni.gov",
+     "label": "“Preliminary Assessment: Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 25 June 2021. https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2023.pdf",
+     "domain": "dni.gov",
+     "label": "“Annual Report on Unidentified Anomalous Phenomena”, Office of the Director of National Intelligence, 2023. https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2023.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2022.pdf",
+     "domain": "dni.gov",
+     "label": "“Annual Report on Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 2022. https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2022.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 17,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/",
+     "domain": "defense.gov",
+     "label": "“DOD Announces Establishment of Unidentified Aerial Phenomena Task Force”, US Department of Defense, 14 August 2020. https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://armedservices.house.gov/hearing/unidentified-aerial-phenomena-implications-national-security/",
+     "domain": "armedservices.house.gov",
+     "label": "“Unidentified Aerial Phenomena: Implications for National Security”, House Armed Services Committee hearing, 17 May 2022. https://armedservices.house.gov/hearing/unidentified-aerial-phenomena-implications-national-security/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 19,
+     "href": "https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/",
+     "domain": "oversight.house.gov",
+     "label": "“Unidentified Anomalous Phenomena: Implications on National Security, Public Safety, and Government Transparency”, House Oversight Committee hearing, 26 July 2023. https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://www.congress.gov/bill/116th-congress/senate-bill/1790",
+     "domain": "congress.gov",
+     "label": "“National Defense Authorization Act for Fiscal Year 2020”, US Congress. https://www.congress.gov/bill/116th-congress/senate-bill/1790 Accessed December 21, 2026"
+    },
+    {
+     "marker": 25,
+     "href": "https://www.congress.gov/bill/117th-congress/house-bill/4350",
+     "domain": "congress.gov",
+     "label": "“National Defense Authorization Act for Fiscal Year 2022”, US Congress. https://www.congress.gov/bill/117th-congress/house-bill/4350 Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "That is a practical legacy of the Nimitz case, even though it does not answer what the object was.",
+   "modality": "statement",
+   "markers": [
+    23
+   ],
+   "refs": [
+    {
+     "marker": 23,
+     "href": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Unidentified%20Aerial%20Phenomena/UAP%20Reporting%20Requirements.pdf",
+     "domain": "secnav.navy.mil",
+     "label": "“UAP Reporting Requirements”, Secretary of the Navy, 2020. https://www.secnav.navy.mil/foia/readingroom/HotTopics/Unidentified%20Aerial%20Phenomena/UAP%20Reporting%20Requirements.pdf Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-nimitz-ufo-case-actually/",
+   "text": "But until more of it is released, the defensible conclusion is the one the official statements imply: the Nimitz aircrew encountered something they could not identify, the FLIR1 video is authentic, and the object’s nature remains unresolved.",
+   "modality": "reported_fact",
+   "markers": [
+    4,
+    7,
+    15
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+     "domain": "media.defense.gov",
+     "label": "“Historical Record Report Volume 1”, All-domain Anomaly Resolution Office, 8 March 2024. https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF Accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "The clip is a short, compressed sensor image from an Advanced Targeting Forward-Looking Infrared (ATFLIR) pod, and the public copy lacks the range, angle, altitude and tracking data needed to turn its apparent motion into a measurement.",
+   "modality": "statement",
+   "markers": [
+    1,
+    5,
+    13
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+     "domain": "nymag.com",
+     "label": "“The Navy Pilot Who Filmed the ‘Tic Tac’ UFO Speaks Out”, New York Magazine, December 2019. https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+     "domain": "navy.mil",
+     "label": "“AN/ASQ-228 Advanced Targeting Forward-Looking Infrared (ATFLIR)”, US Navy fact file. https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "In practice it is better understood as a genuine but limited piece of evidence: real footage of an unidentified infrared source, not a measured demonstration of exotic performance.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    4,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+     "domain": "nytimes.com",
+     "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The New York Times, 26 September 2019. https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+     "domain": "metabunk.org",
+     "label": "“2004 USS Nimitz Tic Tac UAP FLIR1 Video Analysis”, Metabunk. https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "It has the smooth, rounded outline that gave rise to the “Tic Tac” label.",
+   "modality": "statement",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+     "domain": "nymag.com",
+     "label": "“The Navy Pilot Who Filmed the ‘Tic Tac’ UFO Speaks Out”, New York Magazine, December 2019. https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "At the resolution and compression of the public video, a bright source can lose fine detail, and the absence of visible wings, rotors or windows is not a reliable statement about the object’s actual shape.",
+   "modality": "inference",
+   "markers": [
+    13,
+    15
+   ],
+   "refs": [
+    {
+     "marker": 13,
+     "href": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+     "domain": "navy.mil",
+     "label": "“AN/ASQ-228 Advanced Targeting Forward-Looking Infrared (ATFLIR)”, US Navy fact file. https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.navair.navy.mil/product/AN-ASQ-228-ATFLIR",
+     "domain": "navair.navy.mil",
+     "label": "“AN/ASQ-228 ATFLIR”, Naval Air Systems Command. https://www.navair.navy.mil/product/AN-ASQ-228-ATFLIR Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "That makes FLIR1 a sensor record, not a corroborating visual sighting.",
+   "modality": "statement",
+   "markers": [
+    3,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+     "domain": "nymag.com",
+     "label": "“The Navy Pilot Who Filmed the ‘Tic Tac’ UFO Speaks Out”, New York Magazine, December 2019. https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "The Pentagon’s statement said the videos were authentic and that “the aerial phenomena observed in the videos remain characterized as ‘unidentified’.” It did not endorse any claim about speed, shape, origin or technology.",
+   "modality": "inference",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+     "domain": "nytimes.com",
+     "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The New York Times, 26 September 2019. https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "But its display is not a scale model of the outside world: it is a two-dimensional image whose meaning depends on range, sensor angle, zoom, aircraft motion and tracking mode.",
+   "modality": "statement",
+   "markers": [
+    13,
+    14,
+    15
+   ],
+   "refs": [
+    {
+     "marker": 13,
+     "href": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+     "domain": "navy.mil",
+     "label": "“AN/ASQ-228 Advanced Targeting Forward-Looking Infrared (ATFLIR)”, US Navy fact file. https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167741/fa-18ef-super-hornet/",
+     "domain": "navy.mil",
+     "label": "“F/A-18E/F Super Hornet”, US Navy fact file. https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167741/fa-18ef-super-hornet/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.navair.navy.mil/product/AN-ASQ-228-ATFLIR",
+     "domain": "navair.navy.mil",
+     "label": "“AN/ASQ-228 ATFLIR”, Naval Air Systems Command. https://www.navair.navy.mil/product/AN-ASQ-228-ATFLIR Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "Apparent angular movement across the display depends on distance, so a slow object far away can look fast, while a fast object much farther off can look slow.",
+   "modality": "statement",
+   "markers": [
+    8,
+    13
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+     "domain": "metabunk.org",
+     "label": "“2004 USS Nimitz Tic Tac UAP FLIR1 Video Analysis”, Metabunk. https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+     "domain": "navy.mil",
+     "label": "“AN/ASQ-228 Advanced Targeting Forward-Looking Infrared (ATFLIR)”, US Navy fact file. https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "That is not a proven explanation, but it is a serious limit on what the footage alone can establish.",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+     "domain": "metabunk.org",
+     "label": "“2004 USS Nimitz Tic Tac UAP FLIR1 Video Analysis”, Metabunk. https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "The clip therefore cannot support precise claims about shape or surface features.",
+   "modality": "inference",
+   "markers": [
+    8,
+    13
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+     "domain": "metabunk.org",
+     "label": "“2004 USS Nimitz Tic Tac UAP FLIR1 Video Analysis”, Metabunk. https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+     "domain": "navy.mil",
+     "label": "“AN/ASQ-228 Advanced Targeting Forward-Looking Infrared (ATFLIR)”, US Navy fact file. https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "The video authenticates the existence of a recorded contact; it does not supply the missing numbers.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    5,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+     "domain": "nymag.com",
+     "label": "“The Navy Pilot Who Filmed the ‘Tic Tac’ UFO Speaks Out”, New York Magazine, December 2019. https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+     "domain": "metabunk.org",
+     "label": "“2004 USS Nimitz Tic Tac UAP FLIR1 Video Analysis”, Metabunk. https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "Dietrich has said she saw it at a distance but did not observe the same dramatic departure.",
+   "modality": "statement",
+   "markers": [
+    3,
+    6,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+     "domain": "fighterpilotpodcast.com",
+     "label": "“Episode 26: Cmdr David Fravor”, Fighter Pilot Podcast. https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+     "domain": "cbsnews.com",
+     "label": "“UFOs: What does the government know? Alex Dietrich interview”, CBS News, 16 May 2021. https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "It is a different crew, a different sensor geometry and, in public at least, an unestablished link to the same object.",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+     "domain": "nymag.com",
+     "label": "“The Navy Pilot Who Filmed the ‘Tic Tac’ UFO Speaks Out”, New York Magazine, December 2019. https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "Without them, the public cannot establish whether FLIR1 shows the same contact that prompted the intercept, a later contact, or a separate sensor event.",
+   "modality": "statement",
+   "markers": [
+    17,
+    18
+   ],
+   "refs": [
+    {
+     "marker": 17,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+     "domain": "secnav.navy.mil",
+     "label": "“Unidentified Aerial Phenomena”, US Navy FOIA Reading Room. https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "Official reviews since 2021 have repeatedly stressed that most unidentified aerial phenomena reports have mundane explanations or insufficient data, and that better sensor records are needed.",
+   "modality": "statement",
+   "markers": [
+    9,
+    10,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+     "domain": "dni.gov",
+     "label": "“Preliminary Assessment: Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 25 June 2021. https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf",
+     "domain": "science.nasa.gov",
+     "label": "“UAP Independent Study Team Final Report”, NASA, 14 September 2023. https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+     "domain": "media.defense.gov",
+     "label": "“Historical Record Report Volume 1”, All-domain Anomaly Resolution Office, 8 March 2024. https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "With those, analysts could estimate range, physical size and velocity instead of inferring them from a compressed image.",
+   "modality": "statement",
+   "markers": [
+    8,
+    13
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+     "domain": "metabunk.org",
+     "label": "“2004 USS Nimitz Tic Tac UAP FLIR1 Video Analysis”, Metabunk. https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+     "domain": "navy.mil",
+     "label": "“AN/ASQ-228 Advanced Targeting Forward-Looking Infrared (ATFLIR)”, US Navy fact file. https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/the-nimitz-tic-tac-video/",
+   "text": "It does not show what that object was, how far away it was, or whether it behaved in a way that ordinary aircraft, balloons, drones or sensor artefacts could not explain.",
+   "modality": "statement",
+   "markers": [
+    1,
+    4,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+     "domain": "nytimes.com",
+     "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The New York Times, 26 September 2019. https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/",
+     "domain": "metabunk.org",
+     "label": "“2004 USS Nimitz Tic Tac UAP FLIR1 Video Analysis”, Metabunk. https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-uap-flir1-video-analysis.11570/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "On the morning of 14 November 2004, two US Navy F/A-18F Super Hornets from Strike Fighter Squadron 41 (VFA-41) were diverted from a training sortie by the cruiser USS Princeton to investigate a radar contact. Commander David Fravor, then the squadron's commanding officer, and Lieutenant Commander Alex Dietrich were the pilots.",
+   "modality": "statement",
+   "markers": [
+    1,
+    19,
+    20
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 19,
+     "href": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167741/fa-18ef-super-hornet/",
+     "domain": "navy.mil",
+     "label": "“F/A-18E/F Super Hornet”, US Navy fact file. https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167741/fa-18ef-super-hornet/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://www.navair.navy.mil/product/F-A-18E-F-Super-Hornet",
+     "domain": "navair.navy.mil",
+     "label": "“F/A-18E/F Super Hornet”, Naval Air Systems Command. https://www.navair.navy.mil/product/F-A-18E-F-Super-Hornet Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "Their recollections, together with those of Princeton radar personnel, are the human core of the Nimitz case: they agree that something unusual appeared on radar and in the air, but they differ on distance, visible detail, movement and the later reappearance reported at a combat air patrol (CAP) point. No raw radar tracks or controller tapes have been released, so the intercept rests on testimony rather than reconstructable instrument data.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    3,
+    4,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+     "domain": "nytimes.com",
+     "label": "“Glowing Auras and ‘Black Money’: The Pentagon’s Mysterious U.F.O. Program”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.washingtonpost.com/national-security/2021/05/17/ufo-navy-pilots/",
+     "domain": "washingtonpost.com",
+     "label": "“Navy pilots describe encounters with UFOs”, The Washington Post, 17 May 2021. https://www.washingtonpost.com/national-security/2021/05/17/ufo-navy-pilots/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+     "domain": "cbsnews.com",
+     "label": "“UFOs: What does the government know? Alex Dietrich interview”, CBS News, 16 May 2021. https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "The intercept was not the FLIR1 recording: that infrared clip was made on a later sortie by a different crew, through an Advanced Targeting Forward-Looking Infrared (ATFLIR) pod, and its pilot has said he did not see the object visually. The public value of the 14 November testimony is that trained observers describe an object they could not identify; the limit is that the strongest performance claims come from one close visual account, not from a released sensor or radar record.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    6,
+    9,
+    21,
+    22
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+     "domain": "nymag.com",
+     "label": "“The Navy Pilot Who Filmed the ‘Tic Tac’ UFO Speaks Out”, New York Magazine, December 2019. https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/",
+     "domain": "navy.mil",
+     "label": "“AN/ASQ-228 Advanced Targeting Forward-Looking Infrared (ATFLIR)”, US Navy fact file. https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167744/an-asq-228-advanced-targeting-forward-looking-infrared-atflir/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 22,
+     "href": "https://www.navair.navy.mil/product/AN-ASQ-228-ATFLIR",
+     "domain": "navair.navy.mil",
+     "label": "“AN/ASQ-228 ATFLIR”, Naval Air Systems Command. https://www.navair.navy.mil/product/AN-ASQ-228-ATFLIR Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "In Fravor's telling, the controller gave them a position and they flew towards it; when they arrived, the object was over disturbed water. The event was therefore a real operational diversion, not a planned scientific observation or a recorded test.",
+   "modality": "inference",
+   "markers": [
+    1,
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+     "domain": "nytimes.com",
+     "label": "“Glowing Auras and ‘Black Money’: The Pentagon’s Mysterious U.F.O. Program”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.washingtonpost.com/national-security/2021/05/17/ufo-navy-pilots/",
+     "domain": "washingtonpost.com",
+     "label": "“Navy pilots describe encounters with UFOs”, The Washington Post, 17 May 2021. https://www.washingtonpost.com/national-security/2021/05/17/ufo-navy-pilots/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "The two are not interchangeable, and the Nimitz case has often been discussed as though they were.",
+   "modality": "statement",
+   "markers": [
+    1,
+    9,
+    10,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+     "domain": "secnav.navy.mil",
+     "label": "“Unidentified Aerial Phenomena”, US Navy FOIA Reading Room. https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx Accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+     "domain": "dni.gov",
+     "label": "“Preliminary Assessment: Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 25 June 2021. https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "He has also said it began to climb and turn as he manoeuvred towards it, and then accelerated away in a way he had never seen an aircraft do.",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+     "domain": "nytimes.com",
+     "label": "“Glowing Auras and ‘Black Money’: The Pentagon’s Mysterious U.F.O. Program”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+     "domain": "fighterpilotpodcast.com",
+     "label": "“Episode 26: Cmdr David Fravor”, Fighter Pilot Podcast. https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "He has repeated the account in interviews and under oath before Congress, but repetition does not supply the missing instrument record.",
+   "modality": "statement",
+   "markers": [
+    1,
+    5,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+     "domain": "fighterpilotpodcast.com",
+     "label": "“Episode 26: Cmdr David Fravor”, Fighter Pilot Podcast. https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/",
+     "domain": "oversight.house.gov",
+     "label": "“Unidentified Anomalous Phenomena: Implications on National Security, Public Safety, and Government Transparency”, House Oversight Committee hearing, 26 July 2023. https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "The account is therefore strong evidence that Fravor saw something he could not identify, but weak evidence for specific performance figures.",
+   "modality": "inference",
+   "markers": [
+    1,
+    5,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/",
+     "domain": "fighterpilotpodcast.com",
+     "label": "“Episode 26: Cmdr David Fravor”, Fighter Pilot Podcast. https://www.fighterpilotpodcast.com/episodes/026-cmdr-david-fravor/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/",
+     "domain": "oversight.house.gov",
+     "label": "“Unidentified Anomalous Phenomena: Implications on National Security, Public Safety, and Government Transparency”, House Oversight Committee hearing, 26 July 2023. https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "In her telling, the object was something she could not identify, not something whose capabilities she could measure.",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+     "domain": "cbsnews.com",
+     "label": "“UFOs: What does the government know? Alex Dietrich interview”, CBS News, 16 May 2021. https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "The dramatic performance claims depend on Fravor's close view; Dietrich's testimony supports the narrower claim that an unusual object was present, not the stronger claim that it made an extraordinary manoeuvre.",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+     "domain": "cbsnews.com",
+     "label": "“UFOs: What does the government know? Alex Dietrich interview”, CBS News, 16 May 2021. https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "These statements are significant because they suggest the visual sighting was not an isolated error by one pilot, but they remain recollections rather than a reconstructable radar record.",
+   "modality": "statement",
+   "markers": [
+    3,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.washingtonpost.com/national-security/2021/05/17/ufo-navy-pilots/",
+     "domain": "washingtonpost.com",
+     "label": "“Navy pilots describe encounters with UFOs”, The Washington Post, 17 May 2021. https://www.washingtonpost.com/national-security/2021/05/17/ufo-navy-pilots/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "Without those records, an analyst cannot establish how many objects were tracked, how fast they changed altitude, whether the tracks were continuous, or whether the contact seen by Fravor was the same one that appeared at the CAP point.",
+   "modality": "statement",
+   "markers": [
+    9,
+    10
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+     "domain": "secnav.navy.mil",
+     "label": "“Unidentified Aerial Phenomena”, US Navy FOIA Reading Room. https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "Later official reviews have repeatedly stressed that historical cases suffer from incomplete data and that better reporting is needed.",
+   "modality": "statement",
+   "markers": [
+    11,
+    12,
+    13,
+    23,
+    24
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+     "domain": "dni.gov",
+     "label": "“Preliminary Assessment: Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 25 June 2021. https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf",
+     "domain": "science.nasa.gov",
+     "label": "“UAP Independent Study Team Final Report”, NASA, 14 September 2023. https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+     "domain": "media.defense.gov",
+     "label": "“Historical Record Report Volume 1”, All-domain Anomaly Resolution Office, 8 March 2024. https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF Accessed December 21, 2026"
+    },
+    {
+     "marker": 23,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2022.pdf",
+     "domain": "dni.gov",
+     "label": "“Annual Report on Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 2022. https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2022.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2023.pdf",
+     "domain": "dni.gov",
+     "label": "“Annual Report on Unidentified Anomalous Phenomena”, Office of the Director of National Intelligence, 2023. https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2023.pdf Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "No public source identifies the object, and the Pentagon's later authentication of the FLIR1 video did not endorse any claim about its performance or origin.",
+   "modality": "inference",
+   "markers": [
+    1,
+    4,
+    7,
+    8,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+     "domain": "cbsnews.com",
+     "label": "“UFOs: What does the government know? Alex Dietrich interview”, CBS News, 16 May 2021. https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+     "domain": "nytimes.com",
+     "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The New York Times, 26 September 2019. https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "Fravor describes a close visual encounter with enough detail to estimate size and shape; Dietrich says she saw the object at a distance and could not make out such detail. Movement.",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+     "domain": "cbsnews.com",
+     "label": "“UFOs: What does the government know? Alex Dietrich interview”, CBS News, 16 May 2021. https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "Radar operators describe altitude changes, but no public track quantifies them. The CAP-point reappearance.",
+   "modality": "statement",
+   "markers": [
+    1,
+    3,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.washingtonpost.com/national-security/2021/05/17/ufo-navy-pilots/",
+     "domain": "washingtonpost.com",
+     "label": "“Navy pilots describe encounters with UFOs”, The Washington Post, 17 May 2021. https://www.washingtonpost.com/national-security/2021/05/17/ufo-navy-pilots/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/",
+     "domain": "cbsnews.com",
+     "label": "“UFOs: What does the government know? Alex Dietrich interview”, CBS News, 16 May 2021. https://www.cbsnews.com/news/ufo-nimitz-encounter-alex-dietrich-60-minutes-2021-05-16/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "Fravor recalls being told the object reappeared about 60 miles away; that claim is not supported by any released radar track or controller transcript. Identity.",
+   "modality": "inference",
+   "markers": [
+    1,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "The witnesses leave the object unidentified; official reviews have found no confirmed extraterrestrial technology and emphasise mundane explanations or insufficient data for many reports.",
+   "modality": "reported_fact",
+   "markers": [
+    11,
+    12,
+    13
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+     "domain": "dni.gov",
+     "label": "“Preliminary Assessment: Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 25 June 2021. https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf",
+     "domain": "science.nasa.gov",
+     "label": "“UAP Independent Study Team Final Report”, NASA, 14 September 2023. https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+     "domain": "media.defense.gov",
+     "label": "“Historical Record Report Volume 1”, All-domain Anomaly Resolution Office, 8 March 2024. https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "It did not produce a public measurement of what that something was.",
+   "modality": "statement",
+   "markers": [
+    1,
+    9,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+     "domain": "dni.gov",
+     "label": "“Preliminary Assessment: Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 25 June 2021. https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "On-record interviews with Fravor, Dietrich, Day and the Princeton controllers would help, but they would not replace the instrument record.",
+   "modality": "statement",
+   "markers": [
+    9,
+    10,
+    13
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+     "domain": "secnav.navy.mil",
+     "label": "“Unidentified Aerial Phenomena”, US Navy FOIA Reading Room. https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx Accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+     "domain": "media.defense.gov",
+     "label": "“Historical Record Report Volume 1”, All-domain Anomaly Resolution Office, 8 March 2024. https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "Congressional hearings and annual reports have kept the issue alive, but they have not produced a public resolution of the 14 November intercept.",
+   "modality": "statement",
+   "markers": [
+    15,
+    16,
+    17,
+    18,
+    23,
+    24,
+    25
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://armedservices.house.gov/hearing/unidentified-aerial-phenomena-implications-national-security/",
+     "domain": "armedservices.house.gov",
+     "label": "“Unidentified Aerial Phenomena: Implications for National Security”, House Armed Services Committee hearing, 17 May 2022. https://armedservices.house.gov/hearing/unidentified-aerial-phenomena-implications-national-security/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 16,
+     "href": "https://www.armed-services.senate.gov/hearings/21-05-17-unidentified-aerial-phenomena-and-national-security",
+     "domain": "armed-services.senate.gov",
+     "label": "“Unidentified Aerial Phenomena and National Security”, Senate Armed Services Committee hearing, 17 May 2021. https://www.armed-services.senate.gov/hearings/21-05-17-unidentified-aerial-phenomena-and-national-security Accessed December 21, 2026"
+    },
+    {
+     "marker": 17,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/",
+     "domain": "defense.gov",
+     "label": "“DOD Announces Establishment of Unidentified Aerial Phenomena Task Force”, US Department of Defense, 14 August 2020. https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Unidentified%20Aerial%20Phenomena/UAP%20Reporting%20Requirements.pdf",
+     "domain": "secnav.navy.mil",
+     "label": "“UAP Reporting Requirements”, Secretary of the Navy, 2020. https://www.secnav.navy.mil/foia/readingroom/HotTopics/Unidentified%20Aerial%20Phenomena/UAP%20Reporting%20Requirements.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 23,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2022.pdf",
+     "domain": "dni.gov",
+     "label": "“Annual Report on Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 2022. https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2022.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2023.pdf",
+     "domain": "dni.gov",
+     "label": "“Annual Report on Unidentified Anomalous Phenomena”, Office of the Director of National Intelligence, 2023. https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2023.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 25,
+     "href": "https://www.aaro.mil/",
+     "domain": "aaro.mil",
+     "label": "“Unidentified Anomalous Phenomena”, All-domain Anomaly Resolution Office. https://www.aaro.mil/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/nimitz-pilots-what-they-saw/",
+   "text": "The testimony is worth taking seriously; it is not a substitute for the data.",
+   "modality": "statement",
+   "markers": [
+    1,
+    9,
+    11,
+    12
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“USS Nimitz UFO Incident”, The Black Vault. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+     "domain": "dni.gov",
+     "label": "“Preliminary Assessment: Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 25 June 2021. https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf",
+     "domain": "science.nasa.gov",
+     "label": "“UAP Independent Study Team Final Report”, NASA, 14 September 2023. https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-final-report.pdf Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "The 2019 Navy acknowledgment, the April 2020 Department of Defense release and the reporting machinery built afterwards established authenticity and process, not a conclusion.",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+     "domain": "nytimes.com",
+     "label": "“Glowing Auras and ‘Black Money’: The Pentagon’s Mysterious U.F.O. Program”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+     "domain": "nytimes.com",
+     "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The New York Times, 26 September 2019. https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/",
+     "domain": "defense.gov",
+     "label": "“DOD Announces Establishment of Unidentified Aerial Phenomena Task Force”, US Department of Defense, 14 August 2020. https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "Later institutions—the Unidentified Aerial Phenomena Task Force (UAPTF), the All-domain Anomaly Resolution Office (AARO) and annual intelligence reports—broadened the government’s reporting and analysis, but they have not released a case-specific finding on the 2004 interception.",
+   "modality": "reported_fact",
+   "markers": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://www.defense.gov/Spotlights/Unidentified-Aerial-Phenomena-Task-Force/",
+     "domain": "defense.gov",
+     "label": "“Unidentified Aerial Phenomena Task Force”, US Department of Defense. https://www.defense.gov/Spotlights/Unidentified-Aerial-Phenomena-Task-Force/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+     "domain": "dni.gov",
+     "label": "“Preliminary Assessment: Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 25 June 2021. https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.aaro.mil/",
+     "domain": "aaro.mil",
+     "label": "“All-domain Anomaly Resolution Office”, US Department of Defense. https://www.aaro.mil/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+     "domain": "media.defense.gov",
+     "label": "“Historical Record Report Volume 1”, All-domain Anomaly Resolution Office, 8 March 2024. https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "That story made the footage public, but the Pentagon did not then issue a formal statement confirming its authenticity.",
+   "modality": "statement",
+   "markers": [
+    1,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+     "domain": "nytimes.com",
+     "label": "“Glowing Auras and ‘Black Money’: The Pentagon’s Mysterious U.F.O. Program”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "That statement was narrower than many headlines: it confirmed that the Navy treated the footage as genuine and the objects as unexplained, not that any object was extraterrestrial or exotic.",
+   "modality": "reported_fact",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+     "domain": "nytimes.com",
+     "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The New York Times, 26 September 2019. https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "It said the videos were authentic and that “the aerial phenomena observed in the videos remain characterized as ‘unidentified’.” The department did not endorse any claim about speed, agility or technology.",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "It did not mean the object had been analysed and found to exceed conventional performance.",
+   "modality": "reported_fact",
+   "markers": [
+    3,
+    10
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+     "domain": "nymag.com",
+     "label": "“The Navy Pilot Who Filmed the ‘Tic Tac’ UFO Speaks Out”, New York Magazine, December 2019. https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "FLIR1 is the Nimitz-era clip; the other two belong to later incidents and are not evidence about what the Nimitz strike group encountered.",
+   "modality": "inference",
+   "markers": [
+    2,
+    3,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+     "domain": "nytimes.com",
+     "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The New York Times, 26 September 2019. https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The Black Vault, 2019. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "The overlap matters because claims that “AATIP investigated the Nimitz” are not supported by a released case file.",
+   "modality": "disputed",
+   "markers": [
+    1,
+    9,
+    12
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html",
+     "domain": "nytimes.com",
+     "label": "“Glowing Auras and ‘Black Money’: The Pentagon’s Mysterious U.F.O. Program”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html",
+     "domain": "nytimes.com",
+     "label": "“2 Navy Airmen and an Object That ‘Accelerated Like Nothing I’ve Ever Seen’”, The New York Times, 16 December 2017. https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://www.theblackvault.com/documentarchive/advanced-aerospace-weapon-system-applications-program-aawsap/",
+     "domain": "theblackvault.com",
+     "label": "“Advanced Aerospace Weapon System Applications Program”, Defense Intelligence Agency documents via The Black Vault. https://www.theblackvault.com/documentarchive/advanced-aerospace-weapon-system-applications-program-aawsap/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "The task force was not created to revisit the Nimitz sighting alone; it was a broad reporting and analysis body, but its creation came directly after the political pressure generated by the Navy videos and pilot testimony.",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/",
+     "domain": "defense.gov",
+     "label": "“DOD Announces Establishment of Unidentified Aerial Phenomena Task Force”, US Department of Defense, 14 August 2020. https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.defense.gov/Spotlights/Unidentified-Aerial-Phenomena-Task-Force/",
+     "domain": "defense.gov",
+     "label": "“Unidentified Aerial Phenomena Task Force”, US Department of Defense. https://www.defense.gov/Spotlights/Unidentified-Aerial-Phenomena-Task-Force/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "The Nimitz incident was among the historical cases the public debate referenced, but the unclassified assessment did not publish a Nimitz-specific finding.",
+   "modality": "statement",
+   "markers": [
+    6,
+    13
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+     "domain": "dni.gov",
+     "label": "“Preliminary Assessment: Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 25 June 2021. https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://www.congress.gov/bill/116th-congress/house-bill/6395",
+     "domain": "congress.gov",
+     "label": "“National Defense Authorization Act for Fiscal Year 2021”, US Congress. https://www.congress.gov/bill/116th-congress/house-bill/6395 Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "Its remit went beyond the Navy: it covered UAP in all domains, including air, sea, space and underwater.",
+   "modality": "statement",
+   "markers": [
+    7,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://www.aaro.mil/",
+     "domain": "aaro.mil",
+     "label": "“All-domain Anomaly Resolution Office”, US Department of Defense. https://www.aaro.mil/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.congress.gov/bill/117th-congress/house-bill/4350",
+     "domain": "congress.gov",
+     "label": "“National Defense Authorization Act for Fiscal Year 2022”, US Congress. https://www.congress.gov/bill/117th-congress/house-bill/4350 Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "The policy trend is clear: the Nimitz case helped turn an episodic curiosity into a statutory reporting requirement, even though the statute does not order the release of the 2004 radar data.",
+   "modality": "statement",
+   "markers": [
+    14,
+    15,
+    16
+   ],
+   "refs": [
+    {
+     "marker": 14,
+     "href": "https://www.congress.gov/bill/117th-congress/house-bill/4350",
+     "domain": "congress.gov",
+     "label": "“National Defense Authorization Act for Fiscal Year 2022”, US Congress. https://www.congress.gov/bill/117th-congress/house-bill/4350 Accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.congress.gov/bill/117th-congress/house-bill/7776",
+     "domain": "congress.gov",
+     "label": "“National Defense Authorization Act for Fiscal Year 2023”, US Congress. https://www.congress.gov/bill/117th-congress/house-bill/7776 Accessed December 21, 2026"
+    },
+    {
+     "marker": 16,
+     "href": "https://www.congress.gov/bill/118th-congress/house-bill/2670",
+     "domain": "congress.gov",
+     "label": "“National Defense Authorization Act for Fiscal Year 2024”, US Congress. https://www.congress.gov/bill/118th-congress/house-bill/2670 Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "Navy officials framed the change partly as a way to reduce the stigma that had discouraged aviators from reporting unusual encounters.",
+   "modality": "statement",
+   "markers": [
+    17
+   ],
+   "refs": [
+    {
+     "marker": 17,
+     "href": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Unidentified%20Aerial%20Phenomena/UAP%20Reporting%20Requirements.pdf",
+     "domain": "secnav.navy.mil",
+     "label": "“UAP Reporting Requirements”, Secretary of the Navy, 2020. https://www.secnav.navy.mil/foia/readingroom/HotTopics/Unidentified%20Aerial%20Phenomena/UAP%20Reporting%20Requirements.pdf Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "The policy cannot retroactively create records from 2004, but it makes future episodes easier to document.",
+   "modality": "statement",
+   "markers": [
+    17,
+    18
+   ],
+   "refs": [
+    {
+     "marker": 17,
+     "href": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Unidentified%20Aerial%20Phenomena/UAP%20Reporting%20Requirements.pdf",
+     "domain": "secnav.navy.mil",
+     "label": "“UAP Reporting Requirements”, Secretary of the Navy, 2020. https://www.secnav.navy.mil/foia/readingroom/HotTopics/Unidentified%20Aerial%20Phenomena/UAP%20Reporting%20Requirements.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+     "domain": "secnav.navy.mil",
+     "label": "“Unidentified Aerial Phenomena”, US Navy FOIA Reading Room. https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "The direction of travel is towards centralisation; the reality is a patchwork of military, intelligence and civil reporting channels.",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://www.aaro.mil/",
+     "domain": "aaro.mil",
+     "label": "“All-domain Anomaly Resolution Office”, US Department of Defense. https://www.aaro.mil/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+     "domain": "media.defense.gov",
+     "label": "“Historical Record Report Volume 1”, All-domain Anomaly Resolution Office, 8 March 2024. https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "Much of the growth came from better reporting of ordinary objects and sensor artefacts.",
+   "modality": "statement",
+   "markers": [
+    19,
+    20
+   ],
+   "refs": [
+    {
+     "marker": 19,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2022.pdf",
+     "domain": "dni.gov",
+     "label": "“Annual Report on Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 2022. https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2022.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2023.pdf",
+     "domain": "dni.gov",
+     "label": "“Annual Report on Unidentified Anomalous Phenomena”, Office of the Director of National Intelligence, 2023. https://www.dni.gov/files/ODNI/documents/assessments/ODNI-Declassified-Report-DOD-UAP-2023.pdf Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "It does not have the Princeton’s raw radar tracks, the controller transcript, the Nimitz mission report, the FLIR1 sensor metadata or a formal investigation report into the 14 November 2004 intercept.",
+   "modality": "statement",
+   "markers": [
+    3,
+    10,
+    18
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+     "domain": "nymag.com",
+     "label": "“The Navy Pilot Who Filmed the ‘Tic Tac’ UFO Speaks Out”, New York Magazine, December 2019. https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+     "domain": "secnav.navy.mil",
+     "label": "“Unidentified Aerial Phenomena”, US Navy FOIA Reading Room. https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "AARO’s public reports discuss historical cases in general terms and do not provide a Nimitz-specific reconstruction.",
+   "modality": "statement",
+   "markers": [
+    8,
+    10,
+    18,
+    21
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+     "domain": "media.defense.gov",
+     "label": "“Historical Record Report Volume 1”, All-domain Anomaly Resolution Office, 8 March 2024. https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF Accessed December 21, 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html",
+     "domain": "nymag.com",
+     "label": "“The Navy Pilot Who Filmed the ‘Tic Tac’ UFO Speaks Out”, New York Magazine, December 2019. https://nymag.com/intelligencer/2019/12/tic-tac-ufo-video-navy-pilot-chad-underwood.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx",
+     "domain": "secnav.navy.mil",
+     "label": "“Unidentified Aerial Phenomena”, US Navy FOIA Reading Room. https://www.secnav.navy.mil/foia/readingroom/HotTopics/Pages/Unidentified-Aerial-Phenomena.aspx Accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/",
+     "domain": "theblackvault.com",
+     "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The Black Vault, 2019. https://www.theblackvault.com/documentarchive/uss-nimitz-ufo-incident/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "It also noted that many historical cases remain unresolvable because records were lost, classified or never created.",
+   "modality": "statement",
+   "markers": [
+    22,
+    23,
+    24,
+    25
+   ],
+   "refs": [
+    {
+     "marker": 22,
+     "href": "https://www.armed-services.senate.gov/hearings/21-05-17-unidentified-aerial-phenomena-and-national-security",
+     "domain": "armed-services.senate.gov",
+     "label": "“Unidentified Aerial Phenomena and National Security”, Senate Armed Services Committee hearing, 17 May 2021. https://www.armed-services.senate.gov/hearings/21-05-17-unidentified-aerial-phenomena-and-national-security Accessed December 21, 2026"
+    },
+    {
+     "marker": 23,
+     "href": "https://armedservices.house.gov/hearing/unidentified-aerial-phenomena-implications-national-security/",
+     "domain": "armedservices.house.gov",
+     "label": "“Unidentified Aerial Phenomena: Implications for National Security”, House Armed Services Committee hearing, 17 May 2022. https://armedservices.house.gov/hearing/unidentified-aerial-phenomena-implications-national-security/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/",
+     "domain": "oversight.house.gov",
+     "label": "“Unidentified Anomalous Phenomena: Implications on National Security, Public Safety, and Government Transparency”, House Oversight Committee hearing, 26 July 2023. https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 25,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/3700074/aaro-releases-findings-on-us-government-uap-programs/",
+     "domain": "defense.gov",
+     "label": "“AARO Releases Findings on U.S. Government UAP Programs”, US Department of Defense, 8 March 2024. https://www.defense.gov/News/Releases/Release/Article/3700074/aaro-releases-findings-on-us-government-uap-programs/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "Without range and altitude data, the public cannot turn the authenticated video into a test of exotic performance, and no official statement has claimed otherwise.",
+   "modality": "statement",
+   "markers": [
+    3,
+    6,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+     "domain": "dni.gov",
+     "label": "“Preliminary Assessment: Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 25 June 2021. https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+     "domain": "media.defense.gov",
+     "label": "“Historical Record Report Volume 1”, All-domain Anomaly Resolution Office, 8 March 2024. https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "They did not confirm that the objects were extraterrestrial, that they exhibited impossible performance, or that all the reports referred to a single object.",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html",
+     "domain": "nytimes.com",
+     "label": "“U.S. Navy Confirms Videos of UFOs Are Real”, The New York Times, 26 September 2019. https://www.nytimes.com/2019/09/26/science/ufos-navy-videos.html Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "The official record supports neither a confident extraterrestrial conclusion nor a confident mundane one; it supports the limited finding that the object was not identified and that the data needed to resolve it remain unavailable.",
+   "modality": "statement",
+   "markers": [
+    3,
+    6,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+     "domain": "defense.gov",
+     "label": "“Statement by the Department of Defense on the Release of Historical Navy Videos”, US Department of Defense, 27 April 2020. https://www.defense.gov/News/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf",
+     "domain": "dni.gov",
+     "label": "“Preliminary Assessment: Unidentified Aerial Phenomena”, Office of the Director of National Intelligence, 25 June 2021. https://www.dni.gov/files/ODNI/documents/assessments/Preliminary-Assessment-UAP-20210625.pdf Accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF",
+     "domain": "media.defense.gov",
+     "label": "“Historical Record Report Volume 1”, All-domain Anomaly Resolution Office, 8 March 2024. https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR_CLEARED_HISTORICAL_RECORD_REPORT_VOLUME_1.PDF Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/what-the-pentagon-confirmed/",
+   "text": "The government has confirmed the footage and built a system for the future; it has not explained the object.",
+   "modality": "reported_fact",
+   "markers": [
+    4,
+    5,
+    7,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/",
+     "domain": "defense.gov",
+     "label": "“DOD Announces Establishment of Unidentified Aerial Phenomena Task Force”, US Department of Defense, 14 August 2020. https://www.defense.gov/News/Releases/Release/Article/2295279/dod-announces-establishment-of-unidentified-aerial-phenomena-task-force/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.defense.gov/Spotlights/Unidentified-Aerial-Phenomena-Task-Force/",
+     "domain": "defense.gov",
+     "label": "“Unidentified Aerial Phenomena Task Force”, US Department of Defense. https://www.defense.gov/Spotlights/Unidentified-Aerial-Phenomena-Task-Force/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.aaro.mil/",
+     "domain": "aaro.mil",
+     "label": "“All-domain Anomaly Resolution Office”, US Department of Defense. https://www.aaro.mil/ Accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.congress.gov/bill/117th-congress/house-bill/4350",
+     "domain": "congress.gov",
+     "label": "“National Defense Authorization Act for Fiscal Year 2022”, US Congress. https://www.congress.gov/bill/117th-congress/house-bill/4350 Accessed December 21, 2026"
+    }
+   ]
+  }
+ ]
+}
