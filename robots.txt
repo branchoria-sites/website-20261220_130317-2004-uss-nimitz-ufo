@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://branchoria-sites.github.io/website-20261220_130317-2004-uss-nimitz-ufo/sitemap.xml
+Sitemap: http://nimitz-ufo-case.branchoria.com/sitemap.xml
